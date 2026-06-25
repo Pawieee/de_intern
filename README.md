@@ -10,15 +10,14 @@ Directory Structure
 -------------------
 ```
 .
-├── main.py                             # The core Python script containing the data profiling, ETL, and business logic
-├── Dockerfile                          # Docker configuration for containerizing the application
-├── .dockerignore                       # Specifies files to exclude from the Docker build (e.g., .venv)
-├── requirements.txt                    # Python dependencies (generated via uv)
-├── reports/                            # Directory for both the csv ouput and generated data profiling in html format 
 ├── datasets/                           # Directory for datasets
+├── reports/                            # Directory for both the csv ouput and generated data profiling in html format 
+├── .dockerignore                       # Specifies files to exclude from the Docker build (e.g., .venv)
+├── Dockerfile                          # Docker configuration for containerizing the application
+├── main.py                             # The core Python script containing the data profiling, ETL, and business logic
 ├── pyproject.toml                      # Contains packages for uv package manager
+├── requirements.txt                    # Python dependencies (generated via uv)
 ├── uv.lock                             # Package versions for uv package manager
-├── business_logic_report.csv           # Output: Final generated logic report
 └── Business_Logic_Data_Dictionary.xlsx # Output: Generated data dictionary
 ```
 How to Run
